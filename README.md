@@ -172,7 +172,7 @@ and then do a `ldconfig` command:
 Using the "terminal" application give the following commands:
 
     cd ~
-    git clone https://github.com/Kitware/CMake.git
+    git clone --depth 1 https://github.com/Kitware/CMake.git
     cd CMake
     ./bootstrap
     make -j$(nproc)
@@ -185,7 +185,7 @@ Using the "terminal" application give the following commands:
 ImageMagick is a tools for image processing and converting purposes. Using the "terminal" application give the following commands:
 
     cd ~
-    git clone https://github.com/ImageMagick/ImageMagick.git
+    git clone --depth 1 https://github.com/ImageMagick/ImageMagick.git
     cd ImageMagick
     ./configure
     make -j$(nproc)
@@ -233,7 +233,7 @@ Using the "terminal" application give the following commands (for the newest rel
     sudo make install
 
 
-#### 1.15. Compile and install the latest "jpeg-9f" library  ####
+#### 1.15. Compile and install the latest "jpeg" library  ####
 
 Using the "terminal" application give the following commands (for the newest release number of jpeg please reffer to https://www.ijg.org/files/):
 
@@ -263,7 +263,7 @@ Using the "terminal" application give the following commands (the latest release
 Using the "terminal" application give the following commands:
 
     cd ~
-    git clone https://github.com/danito-net/jabcode.git
+    git clone --depth 1 https://github.com/danito-net/jabcode.git
     cd jabcode/src/jabcode/lib
     mkdir BAK
     mv *.a BAK/
